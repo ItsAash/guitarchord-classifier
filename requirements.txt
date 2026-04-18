@@ -1,0 +1,6 @@
+streamlit
+librosa
+sounddevice
+tensorflow
+numpy
+matplotlib
